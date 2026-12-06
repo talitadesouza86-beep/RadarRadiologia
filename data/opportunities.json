@@ -1,7 +1,7 @@
 {
-  "last_update": "2026-12-06T08:43:11.524007-03:00",
-  "total_found": 1,
-  "new_candidates_this_run": 0,
+  "last_update": "2026-12-06T14:39:27.976047-03:00",
+  "total_found": 9,
+  "new_candidates_this_run": 8,
   "notifications_sent": 0,
   "source_runs": [
     {
@@ -92,10 +92,188 @@
     {
       "source": "Bing RSS",
       "status": "success",
-      "candidates": 0
+      "candidates": 8
     }
   ],
   "opportunities": [
+    {
+      "source": "Pesquisa Bing RSS",
+      "title": "Pedro Correa - Técnico em radiologia na hospital São Francisco ...",
+      "city": "Americana",
+      "state": "SP",
+      "category": "emprego",
+      "application_date": "Prazo não informado",
+      "application_url": "https://br.linkedin.com/in/pedro-correa-52591416b",
+      "document_url": null,
+      "matched_terms": [
+        "Técnico em Radiologia"
+      ],
+      "deadline_status": "review",
+      "verification_status": "pending_review",
+      "status": "pending_review",
+      "collected_at": "2026-12-06T17:45:21.432883+00:00",
+      "fingerprint": "c76539d19423785410ad3f72a2d80bd2c93ce981a042239b774069c138083458",
+      "first_seen": "2026-12-06T14:39:27.976047-03:00",
+      "last_seen": "2026-12-06T14:39:27.976047-03:00",
+      "notified": false,
+      "notified_at": null
+    },
+    {
+      "source": "Pesquisa Bing RSS",
+      "title": "Maria Alves - Técnico em radiologia | LinkedIn",
+      "city": "Americana",
+      "state": "SP",
+      "category": "emprego",
+      "application_date": "Prazo não informado",
+      "application_url": "https://br.linkedin.com/in/maria-alves-a06300349",
+      "document_url": null,
+      "matched_terms": [
+        "Técnico em Radiologia"
+      ],
+      "deadline_status": "review",
+      "verification_status": "pending_review",
+      "status": "pending_review",
+      "collected_at": "2026-12-06T17:45:21.433227+00:00",
+      "fingerprint": "a9d8ec018bfb8079c7d8f07661853cbc12d4cb671be42d1d4472225944ae5370",
+      "first_seen": "2026-12-06T14:39:27.976047-03:00",
+      "last_seen": "2026-12-06T14:39:27.976047-03:00",
+      "notified": false,
+      "notified_at": null
+    },
+    {
+      "source": "Pesquisa Bing RSS",
+      "title": "Igor Amorim - Técnico de Radiologia (Cursando). | LinkedIn",
+      "city": "Americana",
+      "state": "SP",
+      "category": "emprego",
+      "application_date": "Prazo não informado",
+      "application_url": "https://br.linkedin.com/in/igor-amorim-29b814170",
+      "document_url": null,
+      "matched_terms": [
+        "Técnico em Radiologia",
+        "Técnico de Radiologia"
+      ],
+      "deadline_status": "review",
+      "verification_status": "pending_review",
+      "status": "pending_review",
+      "collected_at": "2026-12-06T17:45:21.433547+00:00",
+      "fingerprint": "6fed219fa40aa603ed772d079f74383df48907d1b2adc861c9ddc27dad88ac02",
+      "first_seen": "2026-12-06T14:39:27.976047-03:00",
+      "last_seen": "2026-12-06T14:39:27.976047-03:00",
+      "notified": false,
+      "notified_at": null
+    },
+    {
+      "source": "Pesquisa Bing RSS",
+      "title": "Mauricio Gondo Gondo - Técnico em radiologia na Prefeitura Municipal de ...",
+      "city": "Americana",
+      "state": "SP",
+      "category": "emprego",
+      "application_date": "Prazo não informado",
+      "application_url": "https://br.linkedin.com/in/mauricio-gondo-gondo-567134145",
+      "document_url": null,
+      "matched_terms": [
+        "Técnico em Radiologia"
+      ],
+      "deadline_status": "review",
+      "verification_status": "pending_review",
+      "status": "pending_review",
+      "collected_at": "2026-12-06T17:45:21.433879+00:00",
+      "fingerprint": "b55510b6f1de98ee181540fca9bc9cc4671f561092fbc4c18b70fa3c29f3326d",
+      "first_seen": "2026-12-06T14:39:27.976047-03:00",
+      "last_seen": "2026-12-06T14:39:27.976047-03:00",
+      "notified": false,
+      "notified_at": null
+    },
+    {
+      "source": "Pesquisa Bing RSS",
+      "title": "Vinicius Oliveira - Técnico em Radiologia | LinkedIn",
+      "city": "Americana",
+      "state": "SP",
+      "category": "emprego",
+      "application_date": "Prazo não informado",
+      "application_url": "https://br.linkedin.com/in/vinicius-oliveira-677561345",
+      "document_url": null,
+      "matched_terms": [
+        "Técnico em Radiologia"
+      ],
+      "deadline_status": "review",
+      "verification_status": "pending_review",
+      "status": "pending_review",
+      "collected_at": "2026-12-06T17:45:21.434199+00:00",
+      "fingerprint": "bf4ddec81789422e7c1d1ad1e0f5bc28327aec1acb2e9da397f939ad3844ccac",
+      "first_seen": "2026-12-06T14:39:27.976047-03:00",
+      "last_seen": "2026-12-06T14:39:27.976047-03:00",
+      "notified": false,
+      "notified_at": null
+    },
+    {
+      "source": "Pesquisa Bing RSS",
+      "title": "Paulo Roberto Gomes - Técnico em Radiologia Raios-x / Tomografia/Arco ...",
+      "city": "Americana",
+      "state": "SP",
+      "category": "emprego",
+      "application_date": "Prazo não informado",
+      "application_url": "https://br.linkedin.com/in/paulo-roberto-gomes-286109232",
+      "document_url": null,
+      "matched_terms": [
+        "Técnico em Radiologia"
+      ],
+      "deadline_status": "review",
+      "verification_status": "pending_review",
+      "status": "pending_review",
+      "collected_at": "2026-12-06T17:45:21.434746+00:00",
+      "fingerprint": "80c5baecfbf8bb539545ca09dbc7fd30842624a3728f5f95ade76bf396ec0275",
+      "first_seen": "2026-12-06T14:39:27.976047-03:00",
+      "last_seen": "2026-12-06T14:39:27.976047-03:00",
+      "notified": false,
+      "notified_at": null
+    },
+    {
+      "source": "Pesquisa Bing RSS",
+      "title": "Victor Alves - -- técnico em radiologia | LinkedIn",
+      "city": "Americana",
+      "state": "SP",
+      "category": "emprego",
+      "application_date": "Prazo não informado",
+      "application_url": "https://br.linkedin.com/in/victor-alves-41b54a203",
+      "document_url": null,
+      "matched_terms": [
+        "Técnico em Radiologia",
+        "Técnico de Radiologia"
+      ],
+      "deadline_status": "review",
+      "verification_status": "pending_review",
+      "status": "pending_review",
+      "collected_at": "2026-12-06T17:45:21.435066+00:00",
+      "fingerprint": "6eb0669a3bedabe2db9f343ac49f3b4e7231b1c6fa8d6a442335047cf64b779d",
+      "first_seen": "2026-12-06T14:39:27.976047-03:00",
+      "last_seen": "2026-12-06T14:39:27.976047-03:00",
+      "notified": false,
+      "notified_at": null
+    },
+    {
+      "source": "Pesquisa Bing RSS",
+      "title": "Paulo Leite Junior - Técnico em Radiologia | LinkedIn",
+      "city": "Americana",
+      "state": "SP",
+      "category": "emprego",
+      "application_date": "Prazo não informado",
+      "application_url": "https://br.linkedin.com/in/paulo-leite-junior-624382203",
+      "document_url": null,
+      "matched_terms": [
+        "Técnico em Radiologia"
+      ],
+      "deadline_status": "review",
+      "verification_status": "pending_review",
+      "status": "pending_review",
+      "collected_at": "2026-12-06T17:45:21.435380+00:00",
+      "fingerprint": "7071743a2d309d84b53ffa939c9f6b032cd0227decca2649b6c93b6853e4ef86",
+      "first_seen": "2026-12-06T14:39:27.976047-03:00",
+      "last_seen": "2026-12-06T14:39:27.976047-03:00",
+      "notified": false,
+      "notified_at": null
+    },
     {
       "source": "FASCAMP",
       "title": "Edital nº 09/2025 – Técnico de Radiologia – Hospital Regional de Piracicaba",
@@ -112,10 +290,10 @@
       "deadline_status": "review",
       "verification_status": "pending_review",
       "status": "pending_review",
-      "collected_at": "2026-12-06T11:47:53.570590+00:00",
+      "collected_at": "2026-12-06T17:44:27.296612+00:00",
       "fingerprint": "2c526a6b4a959b0cb09878b8222a823b78eaf7bb1a46858f0ca98dddccd96753",
       "first_seen": "2026-11-12T14:55:01.245028-03:00",
-      "last_seen": "2026-12-06T08:43:11.524007-03:00",
+      "last_seen": "2026-12-06T14:39:27.976047-03:00",
       "notified": false,
       "notified_at": null
     }
