@@ -1,5 +1,5 @@
 {
-  "last_update": "2026-12-06T20:37:42.843848-03:00",
+  "last_update": "2026-12-07T08:52:23.906926-03:00",
   "total_found": 9,
   "new_candidates_this_run": 0,
   "notifications_sent": 0,
@@ -290,10 +290,10 @@
       "deadline_status": "review",
       "verification_status": "pending_review",
       "status": "pending_review",
-      "collected_at": "2026-12-06T23:41:09.230115+00:00",
+      "collected_at": "2026-12-07T11:55:58.098615+00:00",
       "fingerprint": "2c526a6b4a959b0cb09878b8222a823b78eaf7bb1a46858f0ca98dddccd96753",
       "first_seen": "2026-11-12T14:55:01.245028-03:00",
-      "last_seen": "2026-12-06T20:37:42.843848-03:00",
+      "last_seen": "2026-12-07T08:52:23.906926-03:00",
       "notified": false,
       "notified_at": null
     }
